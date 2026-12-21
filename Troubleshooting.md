@@ -10,7 +10,7 @@
 | `deploy host unreachable` | Firewall или маршрут с раннера | `nc -vz HOST PORT` из сети раннера |
 | `key rejected` | Нет ключа в `authorized_keys` | `ssh-copy-id -i KEY.pub USER@HOST` |
 | `Host key verification failed` | Хост переустановлен, ключ хоста сменился | Обновить `DEPLOY_KNOWN_HOSTS` (`ssh-keyscan`) |
-| `config.yaml not found on the deploy host` | Оператор не создал конфиг | [[Быстрый старт|Quick-Start]], шаг 3 |
+| `config.yaml not found on the deploy host` | Оператор не создал конфиг | [Быстрый старт](Quick-Start), шаг 3 |
 | `check: source …: 401/403` | Токен протух или нет прав | Обновить токен в `~/.config/<app>/config.yaml` |
 | `check: template: …` | Ошибка в Jinja-шаблоне оператора | Исправить шаблон или убрать `template_file` |
 | Job `deploy` висит в `Queued` | Нет онлайн-раннера с меткой | Проверить раннер и `DEPLOY_RUNNER`, доступ runner group |
