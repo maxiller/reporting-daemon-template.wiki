@@ -47,7 +47,7 @@ ssh-keyscan HOST > /tmp/known_hosts
     --key ~/.ssh/tempo-digest_deploy --known-hosts /tmp/known_hosts
 ```
 
-Подробности — на странице [[CI/CD и деплой|Deployment]].
+Подробности — на странице [CI/CD и деплой](Deployment).
 
 ## 5. Первая задача агенту
 
