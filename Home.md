@@ -7,8 +7,6 @@
 Цикл каждого запуска: **collect → process → render → deliver**.
 Запуск по расписанию делает systemd timer.
 
-Схема взята из `jira-monitor` и `tempo-collector` (организация Uveon-tools).
-
 ## Страницы
 
 | Страница | О чём |
